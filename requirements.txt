@@ -1,0 +1,38 @@
+# Coleta
+google-api-python-client==2.131.0
+youtube-comment-downloader==0.1.67
+playwright==1.44.0
+
+# NLP e Embeddings
+sentence-transformers==3.0.1
+langdetect==1.0.9
+emoji==2.12.1
+
+# LLM e RAG — sem chromadb, usando faiss-cpu
+ollama==0.3.3
+langchain==0.2.6
+langchain-ollama==0.1.1
+langchain-community==0.2.6
+faiss-cpu==1.8.0
+
+# Clustering — HDBSCAN nativo do scikit-learn
+scikit-learn==1.5.0
+numpy==1.26.4
+
+# API
+fastapi==0.111.0
+uvicorn==0.30.1
+pydantic==2.7.4
+pydantic-settings==2.3.4
+
+# Storage
+sqlalchemy==2.0.31
+
+# Utils
+python-dotenv==1.0.1
+httpx==0.27.0
+tqdm==4.66.4
+loguru==0.7.2
+
+langchain-huggingface==0.0.3
+hf_xet==1.0.0
